@@ -96,8 +96,13 @@ nav a {
 }
 
 .box2 {
-grid-template-rows: auto;
-  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: auto;
+  gap: 20px;
+
+  padding: 20px;
+
   border: 0.5px solid white;
   background-color: rgba(78, 45, 98, 0.564);
   box-shadow: 0px 0px 4px 0px rgb(255, 255, 255);
@@ -109,34 +114,24 @@ grid-template-rows: auto;
 .box2-img {
   display: grid;
   place-items: center;
- 
-  
-  padding: 20px;
-
-  background-color: rgba(165, 128, 198, 0.779);
-  min-height: 150px;
-  max-width: 70%;
-  margin: 20px;
-}
-
-.box2-img2 {
-  display: grid;
-  place-items: center;
 
   padding: 20px;
-
   background-color: rgba(165, 128, 198, 0.779);
+
   min-height: 150px;
-  max-width: 70%;
-  margin: 20px;
+  width: 100%;
+  margin: 0;
 }
 
-.box2-img h3 {
+
+
+.box2-img h3,
+.box2-img2 h3 {
   color: white;
-
   font-size: 1.5rem;
   margin: auto;
   text-align: center;
+   
 }
 
 
