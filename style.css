@@ -99,6 +99,21 @@ nav a {
   align-self: center;
 }
 
+.logo {
+  adding: 60px;
+  font-size: 1rem;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.logo-img {
+  width: 20vw;
+  min-width: 200px;
+  height: auto;
+  margin-left: 20px;
+}
+
 .box2 {
   flex-direction: row;
   border: 0.5px solid white;
