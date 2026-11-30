@@ -20,11 +20,7 @@
 
       <div class="box1">
         <div class="logo">
-          <img
-            src="asset/logo.svg"
-            alt="Logo du jeu Skid Racing"
-            class="logo-img"
-          />
+          <!--  <img src="asset/logo.svg" alt="Logo du jeu Skid Racing" /> -->
         </div>
 
         <div class="text-hero">
@@ -43,10 +39,12 @@
       <div class="box2">
         <h2>Choisis ton équipe</h2>
 
-        <ul>
-          <li>Équipe 1</li>
-          <li>Équipe 2</li>
-        </ul>
+        <span class="box2-img">
+          <h3 class="h3-img">Team 1</h3>
+        </span>
+        <span class="box2-img2">
+          <h3 class="h3-img">Team 2</h3>
+        </span>
       </div>
 
       <section class="blur-box">
@@ -70,5 +68,17 @@
         </div>
       </section>
     </main>
+
+    <form action="https://api.web3forms.com/submit" method="POST">
+      <input
+        type="hidden"
+        name="access_key"
+        value="ea73ab5d-36a7-4104-aca5-d9d5d13ba6c0"
+      />
+      <input type="text" name="name" required />
+      <input type="email" name="email" required />
+      <textarea name="message" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
   </body>
 </html>
