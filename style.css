@@ -40,7 +40,7 @@ main {
 }
 nav {
   display: flex;
-  
+
   padding: 10px;
   justify-content: space-evenly;
   background-color: #b14bcd5a;
@@ -85,7 +85,7 @@ nav a {
   width: 350px;
   height: 40px;
   align-self: center;
-   overflow: hidden;
+  overflow: hidden;
 }
 
 .logo {
@@ -101,7 +101,7 @@ nav a {
   grid-template-columns: repeat(2, 1fr);
   grid-template-rows: auto;
   gap: 20px;
-margin-bottom: 20px;
+  margin-bottom: 20px;
   padding: 20px;
 
   border: 0.5px solid white;
@@ -112,7 +112,8 @@ margin-bottom: 20px;
   height: auto;
 }
 
-.box2-img, .box2-img2{
+.box2-img,
+.box2-img2 {
   display: grid;
   place-items: center;
 
@@ -124,18 +125,13 @@ margin-bottom: 20px;
   margin: 0;
 }
 
-
-
 .box2-img h3,
 .box2-img2 h3 {
   color: white;
   font-size: 1.5rem;
   margin: auto;
   text-align: center;
-   
 }
-
-
 
 .box3 {
   display: grid;
@@ -161,8 +157,6 @@ margin-bottom: 20px;
   margin: 0;
 }
 
-
-
 .box3-img h3 {
   color: white;
   font-size: 1.5rem;
@@ -170,14 +164,12 @@ margin-bottom: 20px;
   text-align: center;
 }
 
-
- .section-propos{
+.section-propos {
   padding: 20px;
   margin-top: 20px;
 
   justify-items: center;
   align-items: center;
-
 
   border: 0.5px solid white;
   background-color: rgba(78, 45, 98, 0.564);
@@ -187,14 +179,11 @@ margin-bottom: 20px;
   height: auto;
 }
 
-.img-propos{
-
-   width: 90%;
+.img-propos {
+  width: 90%;
   height: auto;
   margin-bottom: 20px;
-  
 }
-
 
 .blur-box {
   border: 1px solid rgba(255, 255, 255, 0.4);
@@ -204,7 +193,7 @@ margin-bottom: 20px;
     0 4px 20px rgba(255, 255, 255, 0.15),
     inset 0 0 15px rgba(255, 255, 255, 0.05);
 
-      background-color: rgba(78, 45, 98, 0.564);
+  background-color: rgba(78, 45, 98, 0.564);
   box-shadow: 0px 0px 4px 0px rgb(255, 255, 255);
   border-radius: 20px;
 
@@ -213,9 +202,8 @@ margin-bottom: 20px;
   border-radius: 20px;
 }
 
-.img-propos{
-
-   width: 90%;
+.img-propos {
+  width: 90%;
   height: auto;
 }
 /* ---- */
@@ -226,20 +214,27 @@ margin-bottom: 20px;
   }
 }
 
-
-
-.gameplay-img img {
-
-   width: 40%;
-    height: auto;
+.gameplay-section {
+  display: flex;
+  flex-direction: row;
+  gap: 3px;
 }
 
-.gameplay-section{
+.gameplay-img {
+  width: 40%;
+  height: auto;
+}
+
+.infos-box {
+  margin: 20px;
   display: flex;
-  flex-direction: column;
-  gap: 3px;
+  flex-direction: row;
+  align-items: center;
+}
 
-  
-  }
-
-
+.infos-box span {
+  background-color: #fff;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+}
