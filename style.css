@@ -225,3 +225,21 @@ margin-bottom: 20px;
     flex-direction: column;
   }
 }
+
+
+
+.gameplay-img img {
+
+   width: 40%;
+    height: auto;
+}
+
+.gameplay-section{
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+
+  
+  }
+
+
