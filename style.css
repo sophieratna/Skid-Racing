@@ -6,7 +6,7 @@
 
 body {
   min-height: 100vh;
-  margin: 60px;
+  margin: 10px;
   background-color: #3306409c;
   background: url(./asset/backround_purple.jpg) no-repeat center / cover;
   color: white;
@@ -40,6 +40,7 @@ main {
 }
 nav {
   display: flex;
+  
   padding: 10px;
   justify-content: space-evenly;
   background-color: #b14bcd5a;
