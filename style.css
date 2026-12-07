@@ -69,9 +69,9 @@ nav a {
   display: flex;
   flex-direction: column;
   width: 60%;
-
-  justify-content: flex-end;
   padding: 20px;
+  vertical-align: middle;
+  justify-content: center;
 }
 
 .btn-cta {
@@ -93,6 +93,12 @@ nav a {
   display: flex;
   justify-content: flex-start;
   align-items: center;
+}
+
+.logo img {
+  min-width: 10vw;
+  max-width: 420px;
+  height: auto;
 }
 
 .box2 {
